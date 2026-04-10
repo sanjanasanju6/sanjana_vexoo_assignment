@@ -1,0 +1,16 @@
+Vexoo Assignment Summary
+
+1. Ingestion Approach
+Used sliding window with overlap to preserve context. Built a 4-layer knowledge pyramid:
+raw text, summary, category, distilled keywords.
+
+2. Retrieval
+Query matched against all pyramid layers using similarity scoring.
+
+3. Training Setup
+Used GSM8K dataset (3000 train, 1000 test). Applied LoRA-based fine-tuning on a lightweight model.
+
+4. Key Decisions
+- Modular design for scalability
+- Lightweight similarity instead of embeddings
+- Simulated large models for efficiency
